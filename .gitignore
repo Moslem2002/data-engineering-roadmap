@@ -1,0 +1,25 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Data files & logs (keep sample/small files only if intentional)
+*.csv
+*.parquet
+*.json
+*.log
+data/raw/
+data/processed/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
